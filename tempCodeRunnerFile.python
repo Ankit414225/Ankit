@@ -1,0 +1,4 @@
+# a=input("enter first name:")
+# print("length of first name is",len(a))
+str1='h$dj je$$gfi$'
+print(str1.count("$"))
